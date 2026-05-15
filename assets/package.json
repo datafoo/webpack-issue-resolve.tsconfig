@@ -1,0 +1,46 @@
+{
+	"name": "myapp",
+	"type": "module",
+	"repository": {},
+	"description": " ",
+	"license": "MIT",
+	"dependencies": {
+		"react": "^19.2.5",
+		"react-dom": "^19.2.5"
+	},
+	"scripts": {
+		"biome": "biome",
+		"deploy": "webpack --mode production"
+	},
+	"devDependencies": {
+		"@babel/core": "^7.29.0",
+		"@babel/preset-env": "^7.29.3",
+		"@babel/preset-react": "^7.28.5",
+		"@babel/preset-typescript": "^7.28.5",
+		"@biomejs/biome": "2.4.13",
+		"@types/jest": "^30.0.0",
+		"@types/node": "^24.10.1",
+		"@types/react": "^19.2.14",
+		"@types/react-dom": "^19.2.3",
+		"babel-loader": "^10.1.1",
+		"babel-plugin-macros": "^3.1.0",
+		"css-loader": "^7.1.4",
+		"css-minimizer-webpack-plugin": "^7.0.4",
+		"mini-css-extract-plugin": "^2.10.2",
+		"sass": "^1.99.0",
+		"sass-loader": "^16.0.7",
+		"terser-webpack-plugin": "^5.5.0",
+		"ts-node": "^10.9.2",
+		"typescript": "^6.0.3",
+		"webpack": "^5.106.2",
+		"webpack-cli": "^7.0.2"
+	},
+	"overrides": {
+		"serialize-javascript": "^7.0.3",
+		"diff": "8.0.3",
+		"js-yaml": "^4.1.1",
+		"@lingui/cli": {
+			"esbuild": "^0.25.0"
+		}
+	}
+}
